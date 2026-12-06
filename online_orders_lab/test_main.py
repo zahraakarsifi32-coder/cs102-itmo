@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from src.lab5 import main
+import main
 
 
 class TestOrders(unittest.TestCase):
